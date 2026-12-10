@@ -6,7 +6,9 @@ A single-file browser snake game with a neon night look.
 
 ## Play
 
-Open `index.html` in a browser, or serve the folder locally:
+**Play online: https://jdjuandy.github.io/snake/**
+
+Or open `index.html` in a browser, or serve the folder locally:
 
 ```
 python -m http.server 5173
